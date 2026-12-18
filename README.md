@@ -1,5 +1,5 @@
-# Intro to CI/CD Practice Code
-
+# CI/CD Final Project
+## Project Name: CI/CD Final Project
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
 
