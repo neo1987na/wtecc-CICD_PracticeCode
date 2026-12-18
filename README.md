@@ -5,6 +5,9 @@
 
 This repository contains the practice code for the labs in **IBM-CD0215EN-SkillsNetwork Introduction to CI/CD**
 
+
+Author: Dario Imparato
+
 ## Contents
 
 - Lab 1: [Build an empty Pipeline](labs/01_base_pipeline/README.md)
